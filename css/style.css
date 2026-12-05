@@ -42,9 +42,11 @@ a{
 }
 
 .site-header{
-    position: relative;
-    z-index: 10;
-    background: var(--color-dark);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(36, 25, 20, 0.92);
+    backdrop-filter: blur(10px);
     border-bottom: 1px solid rgba(197, 163, 106, 0.18);
 }
 .header-inner{
@@ -71,7 +73,7 @@ a{
 .logo-sub{
     margin-top: 5px;
     color: var(--color-gold);
-    font-size: 9px;
+    font-size: 12px;
     letter-spacing: 3px;
 }
 .main-nav{
@@ -104,6 +106,15 @@ a{
     height: 1px;
     background: var(--color-gold);
 }
+.nav-contact {
+    padding: 10px 20px;
+    border: 1px solid var(--color-gold);
+    color: var(--color-gold);
+}
+.nav-contact:hover {
+    background: var(--color-gold);
+    color: var(--color-dark);
+}
 .menu-toggle{
     display: none;
     width: 44px;
@@ -133,7 +144,7 @@ a{
     min-height: 54px;
     padding: 14px 24px;
 
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 700;
     letter-spacing: 1px;
     text-transform: uppercase;
@@ -208,7 +219,7 @@ a{
 }
 .eyebrow {
     color:var(--color-gold);
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 3px;
     line-height: 1.6;
@@ -248,7 +259,7 @@ a{
     border-top: 1px solid rgba(245, 240, 232, 0.3);
 
     color: rgba(245, 240, 232, 0.7);
-    font-size: 9px;
+    font-size: 12px;
     letter-spacing: 2px;
 }
 .hero-index {
@@ -280,7 +291,7 @@ a{
 }
 .about-content p {
     color: #66574c;
-    font-size: 14px;
+    font-size: 16px;
     line-height: 2;
 }
 .text-link {
@@ -294,7 +305,7 @@ a{
     border-bottom: 1px solid var(--color-gold);
     color: var(--color-dark);
 
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 700;
     letter-spacing: 0.8px;
 
@@ -371,13 +382,13 @@ a{
     top: 20px;
     left: 22px;
     color: var(--color-gold);
-    font-size: 10px;
+    font-size: 12px;
     letter-spacing: 2px;
 }
 .service-card-content p{
     margin-bottom: 10px;
     color: var(--color-gold);
-    font-size: 9px;
+    font-size: 12px;
     letter-spacing: 1.5px;
 }
 .service-card h3{
@@ -413,7 +424,7 @@ a{
 .visit-hours > span{
     margin-bottom: 10px;
     color: var(--color-gold);
-    font-size: 9px;
+    font-size: 12px;
     letter-spacing: 2px;
 }
 .visit-hours p{
@@ -428,7 +439,7 @@ a{
 }
 .visit-hours small{
     color: rgba(245, 240, 232, 0.72);
-    font-size: 11px;
+    font-size: 13px;
 }
 .site-footer{
     padding-top: 45px;
@@ -455,7 +466,7 @@ a{
     padding-block: 22px;
     border-top: 1px solid rgba(197, 163, 106, 0.2);
     color: rgba(245, 240, 232, 0.72);
-    font-size: 10px;
+    font-size: 12px;
 }
 .footer-bottom a{
     color: var(--color-gold);
@@ -473,7 +484,7 @@ button:focus-visible{
         gap: 17px;
     }
     .nav-link {
-        font-size: 11px;
+        font-size: 13px;
     }
     .about-grid {
         gap: 45px;
@@ -512,7 +523,11 @@ button:focus-visible{
     .nav-link {
         padding: 14px 0;
         border-top: 1px solid rgba(197, 163, 106, 0);
-        font-size: 12px;
+        font-size: 13px;
+    }
+    .nav-contact {
+        margin-top: 12px;
+        text-align:center;
     }
     .nav-link.active::after {
         display: none;
@@ -540,7 +555,7 @@ button:focus-visible{
     }
     .hero-bottom {
         margin-top: 65px;
-        font-size: 8px;
+        font-size: 11px;
         letter-spacing: 1px;
     }
     .section-padding {
