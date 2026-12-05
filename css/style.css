@@ -7,8 +7,8 @@
     --color-white: #fffdf9;
     --color-muted: #b8a99b;
 
-    --font-body: Arial, sans-serif;
-    --font-heading: Georgia, serif;
+    --font-body: "Inter", Arial, sans-serif;
+    --font-heading: "Cormorant Garamond", Georgia, serif;
 
     --container-width: 1200px;
 }
@@ -222,7 +222,7 @@ a{
     font-size: clamp(68px, 10vw, 126px);
     font-weight: 400;
     line-height: 0.98;
-    letter-spacing: -4px;
+    letter-spacing: -2px;
 }
 .hero h1 span {
     color: var(--color-gold);
