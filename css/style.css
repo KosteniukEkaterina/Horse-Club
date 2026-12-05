@@ -1,11 +1,9 @@
 :root {
     --color-dark: #241914;
     --color-chocolate: #38271f;
-    --color-brown: #786254;
     --color-gold: #c5a36a;
     --color-cream: #f5f0e8;
     --color-white: #fffdf9;
-    --color-muted: #b8a99b;
 
     --font-body: "Inter", Arial, sans-serif;
     --font-heading: "Cormorant Garamond", Georgia, serif;
@@ -85,7 +83,7 @@ a{
     position: relative;
     padding-block: 10px;
 
-    color: var(--color-muted);
+    color: rgba(245, 240, 232, 0.72);
     font-size: 12px;
     letter-spacing: 0.5px;
 
@@ -277,7 +275,7 @@ a{
     letter-spacing: -1px;
 }
 .about h2 span {
-    color: var(--color-brown);
+    color: var(--color-chocolate);
     font-style: italic;
 }
 .about-content p {
@@ -303,7 +301,7 @@ a{
     transition: color 0.2s ease;
 }
 .text-link:hover {
-    color: var(--color-brown);
+    color: var(--color-chocolate);
 }
 .services-preview {
     background: var(--color-dark);
@@ -419,7 +417,7 @@ a{
     letter-spacing: 2px;
 }
 .visit-hours p{
-    color: var(--color-muted);
+    color: rgba(245, 240, 232, 0.72);
     font-size: 13px;
 }
 .visit-hours strong {
@@ -429,7 +427,7 @@ a{
     font-weight: 400;
 }
 .visit-hours small{
-    color: var(--color-muted);
+    color: rgba(245, 240, 232, 0.72);
     font-size: 11px;
 }
 .site-footer{
@@ -443,7 +441,7 @@ a{
 }
 .footer-tagline {
     justify-self: end;
-    color: var(--color-muted);
+    color: rgba(245, 240, 232, 0.72);
     font-family: var(--font-heading);
     font-size: 15px;
     font-style: italic;
@@ -456,7 +454,7 @@ a{
     margin-top: 25px;
     padding-block: 22px;
     border-top: 1px solid rgba(197, 163, 106, 0.2);
-    color: var(--color-muted);
+    color: rgba(245, 240, 232, 0.72);
     font-size: 10px;
 }
 .footer-bottom a{
@@ -466,6 +464,9 @@ a:focus-visible,
 button:focus-visible{
     outline: 2px solid var(--color-gold);
     outline-offset: 5px;
+}
+.about .eyebrow {
+    color: var(--color-chocolate);
 }
 @media (max-width: 1024px) {
     .main-nav {
