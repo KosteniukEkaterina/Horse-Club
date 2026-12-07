@@ -479,6 +479,16 @@ button:focus-visible{
 .about .eyebrow {
     color: var(--color-chocolate);
 }
+
+.arrow {
+    width: 1.1em;
+    height: 1.1em;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: square;
+}
 @media (max-width: 1024px) {
     .main-nav {
         gap: 17px;
@@ -559,7 +569,7 @@ button:focus-visible{
         letter-spacing: 1px;
     }
     .section-padding {
-        padding-block: 75px;
+        padding-block: 52px;
     }
     .about-grid {
         grid-template-columns: 1fr;
@@ -597,8 +607,17 @@ button:focus-visible{
     .footer-bottom {
         grid-column: auto;
         flex-wrap: wrap;
+
+        }
+        .about-content p {
+            font-size: 15px;
+            line-height: 1.8;
+        }
+        .about .text-link {
+            margin-top: 20px;
+        }
     }
-}
+
 @media (max-width: 380px) {
     .hero h1 {
         font-size: 60px;
