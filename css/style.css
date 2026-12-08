@@ -489,6 +489,29 @@ button:focus-visible{
     stroke-width: 1.5;
     stroke-linecap: square;
 }
+--Services--
+.page-hero {
+    padding-block: 90px 60px;
+    background: var(--color-chocolate);
+    border-bottom: 1px solid rgba(197, 163, 106, 0.2);
+}
+.page-hero h1 {
+    margin-top: 24px;
+    font-family: var(--font-heading);
+    font-size: clamp(48px, 7vw, 88px);
+    font-weight: 400;
+    line-height: 1.05;
+}
+.page-hero h1 span {
+    color: var(--color-gold);
+    font-style: italic;
+}
+.page-hero-text {
+    max-width: 520px;
+    margin-top: 24px;
+    color: rgba(245, 240, 232, 0.8);
+    font-size: 16px;
+}
 @media (max-width: 1024px) {
     .main-nav {
         gap: 17px;
