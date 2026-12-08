@@ -565,6 +565,38 @@ button:focus-visible{
     font-size: 22px;
     font-weight: 500;
 }
+.page-section.light {
+    background: var(--color-cream);
+    color: var(--color-dark);
+}
+.page-section.light .eyebrow {
+    color: var(--color-chocolate);
+}
+.page-section h2 {
+    margin-top: 24px;
+    font-family: var(--font-heading);
+    font-size: clamp(36 px, 4.5vw, 58px);
+    font-weight: 400;
+    line-height: 1.2;
+}
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+}
+.split-text {
+    max-width: 420px;
+    margin-top: 20px;
+    font-size: 16px;
+}
+.page-section.light .price-list li {
+    border-top-color: rgba(56, 39, 31, 0.2);
+}
+.page-section.light .price-list strong {
+    color: var(--color-chocolate);
+}
+
 @media (max-width: 1024px) {
     .main-nav {
         gap: 17px;
@@ -691,6 +723,10 @@ button:focus-visible{
         }
         .about .text-link {
             margin-top: 20px;
+        }
+        .split {
+            grid-template-columns: 1fr;
+            gap: 32px;
         }
     }
 
