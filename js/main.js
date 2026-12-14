@@ -27,3 +27,21 @@ if (menuToggle && mainNav) {
         }
     });
 }
+const form = document.querrySelector("#contact-form");
+if (form) {
+    const message = document.querrySelector("#form-message");
+    form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        const name = form.querrySelector("#name").value.trim();
+        const phone = form.querrySelector("#phone").value.trim();
+        const digits = phone.replace(/\D/g, "");
+        if (name.lenght < 2) {
+            message.textContent = "Please enter your name (at least 2 letters).";
+            message.className = "form-message is-error";
+            return;
+        }
+        message.textContent = "Thank you! We will contact you soon.";
+        message.className = "form-message is-success";
+        form.reset();
+    })
+}
