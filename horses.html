@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta
+            name="description"
+            content="Discover horse riding, outdoor adventures and unforgettable moments at Horse Club Bălți">
+        <title>Our Horses | Horse Club Bălți</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/main.js" defer></script>
+        <script src="data/horses.js" defer></script>
+        <script src="js/horses.js" defer></script>
+    </head>
+
+    <body>
+        <header class="site-header">
+            <div class="container header-inner">
+
+                <a href="index.html" class="logo" aria-label="Horse Club Bălți - Home">
+                    <span class="logo-main">HORSE CLUB</span>
+                    <span class="logo-sub">BĂLȚI · MOLDOVA</span>
+                </a>
+
+             <button
+               class="menu-toggle"
+               type="button"
+               aria-label="Open navigation menu"
+               aria-expanded="false"
+               aria-controls="main-nav">
+            <span></span>
+            <span></span>
+            </button>
+            
+            <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="horses.html" class="nav-link">Our Horses</a>
+                <a href="schedule.html" class="nav-link">Schedule</a>
+                <a href="contacts.html" class="nav-link nav-contact">Contact Us</a>
+            </nav>
+            
+            </div>
+        </header>
+
+        <main>
+            <section class="page-hero page-hero--horses">
+                <div class="container">
+                    <p class="eyebrow">OUR HORSES</p>
+                    <h1>Meet the <span>herd.</span></h1>
+                    <p class="page-hero-text">
+                        Every horse has its own character. Find your companion.
+                    </p>
+                </div>
+            </section>
+            <section class="page-section section-padding">
+                <div class="container">
+                    <div class="filters" role="group" aria-label="Filter horses by level">
+                        <button class="filter-btn is-active" type="button" data-level="all" ariia-pressed="true">ALL</button>
+                        <button class="filter-btn" type="button" data-level="beginner" aria-pressed="false">Beginner</button>
+                        <button class="filter-btn" type="button" data-level="intermediate" aria-pressed="false">Intermediate</button>
+                        <button class="filter-btn" type="button" data-level="advanced" aria-pressed="false">Advanced</button>
+                    </div>
+                    <p class="horse-count" id="horse-count"></p>
+                    <div class="horse-grid" id="horse-grid"></div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-main">HORSE CLUB</span>
+                    <span class="logo-sub">BĂLȚI · MOLDOVA</span>
+                </a>
+                <p class="footer-tagline">
+                    A timeless bond between horse and human.
+                </p>
+                <div class="footer-bottom">
+                    <span>© 2026 Horse Club Bălți</span>
+                    <a href="contacts.html">Get in touch <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+                </div>
+            </div>
+        </footer>
+    </body>
+    </html>
+   
